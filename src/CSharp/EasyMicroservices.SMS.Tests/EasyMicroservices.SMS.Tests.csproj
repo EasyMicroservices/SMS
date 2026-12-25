@@ -35,6 +35,7 @@
   <ItemGroup>
     <ProjectReference Include="..\EasyMicroservices.SMS.Kavenegar\EasyMicroservices.SMS.Kavenegar.csproj" />
     <ProjectReference Include="..\EasyMicroservices.SMS.PayamakServiceIR\EasyMicroservices.SMS.PayamakServiceIR.csproj" />
+    <ProjectReference Include="..\EasyMicroservices.SMS.FarazSms\EasyMicroservices.SMS.FarazSms.csproj" />
     <ProjectReference Include="..\EasyMicroservices.SMS.VirtualServerForTests\EasyMicroservices.SMS.VirtualServerForTests.csproj" />
   </ItemGroup>
 
